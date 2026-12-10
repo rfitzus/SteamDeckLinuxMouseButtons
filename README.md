@@ -1,6 +1,6 @@
 # SteamDeckLinuxMouseButtons
 
-Map Mouse Buttons to Shift and Control.
+Map Side Mouse Buttons(Forward and Back) to Shift and Control.  
 
 Complete these steps to map the mouse side buttons to Shift and Control.
 
