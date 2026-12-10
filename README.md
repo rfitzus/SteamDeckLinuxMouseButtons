@@ -1,32 +1,47 @@
 # SteamDeckLinuxMouseButtons
 Map Mouse Buttons to Shift and Control.
 
-Conplete these steps to map the mouse side buttons to Shift and Control.
+Complete these steps to map the mouse side buttons to Shift and Control.
+OR
+Run the "setup-key.sh" file to run these with a script. Update the shell script file locations accordingly.
 
-## Disable SteamOS readonly
+You must repeat this after every SteamDeck update.  The SteamDeck updates wipe anything configured with sudo.
 
-# sudo steamos-readonly disable
+### Disable SteamOS readonly
+
+```
+sudo steamos-readonly disable
+```
 
 ### Initialize Pacman and Reset signatures for Pacman
-
-# sudo pacman-key --init
-# sudo pacman-key --populate archlinux
-# sudo pacman-key --populate holo
-# sudo pacman-key --refresh-key
-
+```
+sudo pacman-key --init
+sudo pacman-key --populate archlinux
+sudo pacman-key --populate holo
+sudo pacman-key --refresh-key
+```
 
 ### Install KeyD
 
-# sudo pacman -S keyd
+```
+sudo pacman -S keyd
+```
 
-### copy the default conf file
+### Copy the Default Config File to KeyD Directory
+```
+sudo cp /home/deck/Desktop/default.conf /etc/keyd/
+```
 
-# sudo cp /home/deck/Desktop/default.conf /etc/keyd/
+### Start KeyD
 
-# sudo systemctl start keyd
+```
+sudo systemctl start keyd
+```
 
-# sudo keyd reload
+### Confirm KeyD is Running
 
-# systemctl status keyd
-
-# sudo journalctl -eu keyd
+```
+sudo keyd reload
+systemctl status keyd
+sudo journalctl -eu keyd
+```
