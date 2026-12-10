@@ -6,7 +6,7 @@ Complete these steps to map the mouse side buttons to Shift and Control.
 
 OR...
 
-Run the "setup-key.sh" file to run these with a script. Update the shell script file locations accordingly.
+Run the "setup-keyd.sh" file to run these with a script. Update the shell script file locations accordingly.
 
 You must repeat this after every SteamDeck update.  The SteamDeck updates wipe anything configured with sudo.
 
