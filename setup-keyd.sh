@@ -61,7 +61,7 @@ fi
 echo ""
 
 # 6. Check status and logs
-if confirm_step "View KeyD systemctl status and logs"; then
+if confirm_step "View KeyD systemctl status and logs. This is final step.  Close the log viewer afterwards using CTRL+C."; then
     systemctl status keyd
     sudo journalctl -eu keyd
 else
